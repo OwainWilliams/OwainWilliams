@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Refresh the blog and NuGet lists in README.md (stdlib only)."""
+"""Refresh the activity, blog and NuGet lists in README.md (stdlib only)."""
 import datetime as dt, json, os, re, sys, urllib.request
 import xml.etree.ElementTree as ET
 
@@ -37,8 +37,48 @@ def packages():
                f"| ![v](https://img.shields.io/nuget/v/{n}?style=flat-square&label=&color=7928ca) "
                f"| ![dl](https://img.shields.io/nuget/dt/{n}?style=flat-square&label=&color=00b8b0) |")
 
+EMOJI = {"PullRequestEvent": "🔀", "IssuesEvent": "🐛", "ReleaseEvent": "🚀", "CreateEvent": "✨", "PushEvent": "⬆️"}
+
+def describe(e):
+    """One short markdown line for an event, or None to skip it."""
+    t, repo, pl = e["type"], e["repo"]["name"], e["payload"]
+    link = f"**[{repo.split('/')[-1]}](https://github.com/{repo})**"
+    if t == "PullRequestEvent":
+        pr = pl["pull_request"]
+        if pl["action"] == "opened": verb = "Opened PR"
+        elif pl["action"] == "closed" and pr.get("merged"): verb = "Merged PR"
+        else: return None
+        return t, repo, f"{verb} [{pr['title']}]({pr['html_url']}) in {link}"
+    if t == "IssuesEvent" and pl["action"] == "opened":
+        i = pl["issue"]; return t, repo, f"Opened issue [{i['title']}]({i['html_url']}) in {link}"
+    if t == "ReleaseEvent" and pl["action"] == "published":
+        r = pl["release"]; return t, repo, f"Released [{r.get('name') or r['tag_name']}]({r['html_url']}) in {link}"
+    if t == "CreateEvent" and pl["ref_type"] == "repository":
+        return t, repo, f"Created {link}"
+    if t == "PushEvent":
+        return t, repo, f"Pushed to {link}"
+    return None
+
+def activity():
+    req = urllib.request.Request("https://api.github.com/users/OwainWilliams/events/public?per_page=100",
+                                 headers={"User-Agent": "readme-updater"})
+    if os.environ.get("GITHUB_TOKEN"): req.add_header("Authorization", f"Bearer {os.environ['GITHUB_TOKEN']}")
+    with urllib.request.urlopen(req, timeout=20) as r: events = json.load(r)
+    yield from activity_rows(events)
+
+def activity_rows(events, limit=6):
+    seen, out = set(), []
+    for e in events:
+        d = describe(e)
+        if not d or d[:2] in seen: continue      # one line per (kind, repo)
+        seen.add(d[:2])
+        day = dt.datetime.strptime(e["created_at"], "%Y-%m-%dT%H:%M:%SZ").strftime("%d %b")
+        out.append(f"- {EMOJI[d[0]]} {d[2]} · {day}")
+        if len(out) == limit: break
+    yield from out
+
 if __name__ == "__main__":
-    for marker, fn in (("BLOG-POST-LIST", posts), ("NUGET-LIST", packages)):
+    for marker, fn in (("ACTIVITY-LIST", activity), ("BLOG-POST-LIST", posts), ("NUGET-LIST", packages)):
         try:
             lines = list(fn())
             if lines: inject(marker, lines)

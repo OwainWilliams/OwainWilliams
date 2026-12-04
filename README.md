@@ -19,6 +19,21 @@ Senior .NET developer from Scotland, working mostly with **Umbraco**, **.NET** a
 
 </div>
 
+## 📌 Pinned
+
+| Repo | What it does | Stars | Language |
+|---|---|---|---|
+| **[umbPublisher](https://github.com/OwainWilliams/umbPublisher)** | Obsidian plugin that publishes notes to Umbraco 15+ as content nodes | ![stars](https://img.shields.io/github/stars/OwainWilliams/umbPublisher?style=flat-square&label=%E2%AD%90&color=ff0080) | TypeScript |
+| **[OC.PowerSort](https://github.com/OwainWilliams/OC.PowerSort)** | Enhanced sorting for Umbraco backoffice content nodes | ![stars](https://img.shields.io/github/stars/OwainWilliams/OC.PowerSort?style=flat-square&label=%E2%AD%90&color=ff0080) | C# |
+| **[GitKrakenThemes](https://github.com/OwainWilliams/GitKrakenThemes)** | Free themes for GitKraken | ![stars](https://img.shields.io/github/stars/OwainWilliams/GitKrakenThemes?style=flat-square&label=%E2%AD%90&color=ff0080) | — |
+| **[ManagementApiDemo](https://github.com/OwainWilliams/ManagementApiDemo)** | Demos of the Umbraco Management API in TypeScript | ![stars](https://img.shields.io/github/stars/OwainWilliams/ManagementApiDemo?style=flat-square&label=%E2%AD%90&color=ff0080) | TypeScript |
+
+## ⚡ Recent activity
+
+<!-- ACTIVITY-LIST:START -->
+_Fills in on the first daily run._
+<!-- ACTIVITY-LIST:END -->
+
 ## ✍️ Latest posts
 
 <!-- BLOG-POST-LIST:START -->
