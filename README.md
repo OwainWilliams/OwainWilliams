@@ -38,12 +38,12 @@ _Fills in on the first daily run._
 
 <!-- BLOG-POST-LIST:START -->
 | Date | Post |
-|:-:|---|
-| ![28%20Sep](https://img.shields.io/badge/28%20Sep-ff0080?style=flat-square) | **[AI as a learning tool](https://owain.codes/blog/2026/september/ai-as-a-learning-tool/)** |
-| ![27%20Sep](https://img.shields.io/badge/27%20Sep-ff0080?style=flat-square) | **[The coffee log, rebuilt in .NET](https://owain.codes/blog/2026/september/the-coffee-log-rebuilt-in-net/)** |
-| ![25%20Sep](https://img.shields.io/badge/25%20Sep-ff0080?style=flat-square) | **[Time to reset](https://owain.codes/blog/2026/september/time-to-reset/)** |
-| ![3%20Sep](https://img.shields.io/badge/3%20Sep-ff0080?style=flat-square) | **[Initials.Autolink](https://owain.codes/blog/2026/september/initialsautolink/)** |
-| ![27%20Jul](https://img.shields.io/badge/27%20Jul-ff0080?style=flat-square) | **[A reusable deploy pipeline for Umbraco Cloud](https://owain.codes/blog/2026/july/a-reusable-deploy-pipeline-for-umbraco-cloud/)** |
+|---|---|
+| ![27%20Nov](https://img.shields.io/badge/27%20Nov-ff0080?style=flat-square) | **[Cleaning Up After Claude Worktrees](https://owain.codes/blog/2026/november/cleaning-up-after-claude-worktrees/)** |
+| ![27%20Nov](https://img.shields.io/badge/27%20Nov-ff0080?style=flat-square) | **[Virtual Office - a team of Claude agents in a pixel art office](https://owain.codes/blog/2026/november/virtual-office-a-team-of-claude-agents-in-a-pixel-art-office/)** |
+| ![6%20Nov](https://img.shields.io/badge/6%20Nov-ff0080?style=flat-square) | **[umbPublisher 1.7.4](https://owain.codes/blog/2026/november/umbpublisher-174/)** |
+| ![5%20Nov](https://img.shields.io/badge/5%20Nov-ff0080?style=flat-square) | **[Less Coding, More Big Dreaming](https://owain.codes/blog/2026/november/less-coding-more-big-dreaming/)** |
+| ![29%20Oct](https://img.shields.io/badge/29%20Oct-ff0080?style=flat-square) | **[Umbraco Features with Claude Worktrees](https://owain.codes/blog/2026/october/umbraco-features-with-claude-worktrees/)** |
 <!-- BLOG-POST-LIST:END -->
 
 ## 📦 NuGet packages
