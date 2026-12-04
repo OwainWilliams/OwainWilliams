@@ -14,7 +14,7 @@ def inject(marker, lines):
 
 def post_rows(items):
     yield "| Date | Post |"
-    yield "|---|---|"
+    yield "|:-:|---|"
     for title, link, date in items:
         d = date.strftime("%d %b").lstrip("0").replace(" ", "%20")
         yield f"| ![{d}](https://img.shields.io/badge/{d}-ff0080?style=flat-square) | **[{title}]({link})** |"
@@ -77,7 +77,17 @@ def activity_rows(events, limit=6):
         if len(out) == limit: break
     yield from out
 
+def wrapped_card():
+    """Save the Wrapped card into the repo: GitHub's image proxy often fails to load it directly."""
+    u = "https://git-wrapped.com/api/github/wrapped-card?username=OwainWilliams&theme=0"
+    with urllib.request.urlopen(u, timeout=30) as r: data = r.read()
+    if not data.startswith(b"\x89PNG"): raise ValueError("not a PNG")
+    os.makedirs(os.path.join(os.path.dirname(README), "assets"), exist_ok=True)
+    with open(os.path.join(os.path.dirname(README), "assets", "wrapped-card.png"), "wb") as f: f.write(data)
+
 if __name__ == "__main__":
+    try: wrapped_card()
+    except Exception as e: print(f"wrapped card failed, left unchanged: {e}", file=sys.stderr)
     for marker, fn in (("ACTIVITY-LIST", activity), ("BLOG-POST-LIST", posts), ("NUGET-LIST", packages)):
         try:
             lines = list(fn())
