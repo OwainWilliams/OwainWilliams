@@ -22,27 +22,31 @@ Senior .NET developer from Scotland, working mostly with **Umbraco**, **.NET** a
 ## ✍️ Latest posts
 
 <!-- BLOG-POST-LIST:START -->
-- [AI as a learning tool](https://owain.codes/blog/2026/september/ai-as-a-learning-tool/) · 28 Sep 2026
-- [The coffee log, rebuilt in .NET](https://owain.codes/blog/2026/september/the-coffee-log-rebuilt-in-net/) · 27 Sep 2026
-- [Time to reset](https://owain.codes/blog/2026/september/time-to-reset/) · 25 Sep 2026
-- [Initials.Autolink](https://owain.codes/blog/2026/september/initialsautolink/) · 03 Sep 2026
-- [A reusable deploy pipeline for Umbraco Cloud](https://owain.codes/blog/2026/july/a-reusable-deploy-pipeline-for-umbraco-cloud/) · 27 Jul 2026
+| Date | Post |
+|:-:|---|
+| ![28%20Sep](https://img.shields.io/badge/28%20Sep-ff0080?style=flat-square) | **[AI as a learning tool](https://owain.codes/blog/2026/september/ai-as-a-learning-tool/)** |
+| ![27%20Sep](https://img.shields.io/badge/27%20Sep-ff0080?style=flat-square) | **[The coffee log, rebuilt in .NET](https://owain.codes/blog/2026/september/the-coffee-log-rebuilt-in-net/)** |
+| ![25%20Sep](https://img.shields.io/badge/25%20Sep-ff0080?style=flat-square) | **[Time to reset](https://owain.codes/blog/2026/september/time-to-reset/)** |
+| ![3%20Sep](https://img.shields.io/badge/3%20Sep-ff0080?style=flat-square) | **[Initials.Autolink](https://owain.codes/blog/2026/september/initialsautolink/)** |
+| ![27%20Jul](https://img.shields.io/badge/27%20Jul-ff0080?style=flat-square) | **[A reusable deploy pipeline for Umbraco Cloud](https://owain.codes/blog/2026/july/a-reusable-deploy-pipeline-for-umbraco-cloud/)** |
 <!-- BLOG-POST-LIST:END -->
 
 ## 📦 NuGet packages
 
 <!-- NUGET-LIST:START -->
-- [Umbraco.Community.MediaColourFinder](https://www.nuget.org/packages/Umbraco.Community.MediaColourFinder) · v1.0.2 · ⬇ 29,634
-- [OC.MediaColourFinderV2](https://www.nuget.org/packages/OC.MediaColourFinderV2) · v2.0.0 · ⬇ 3,961
-- [oc.MultipleDatePicker](https://www.nuget.org/packages/oc.MultipleDatePicker) · v1.0.0 · ⬇ 3,111
-- [OC.PowerSort](https://www.nuget.org/packages/OC.PowerSort) · v17.2.1 · ⬇ 1,820
-- [OC.Automate.Mastodon](https://www.nuget.org/packages/OC.Automate.Mastodon) · v2.0.2 · ⬇ 1,599
-- [OC.MultiHotspot](https://www.nuget.org/packages/OC.MultiHotspot) · v18.0.1 · ⬇ 1,498
-- [OC.UFMFallbacks](https://www.nuget.org/packages/OC.UFMFallbacks) · v17.2.0 · ⬇ 1,307
-- [OC.Automate.LinkedIn](https://www.nuget.org/packages/OC.Automate.LinkedIn) · v2.1.0 · ⬇ 1,064
-- [OC.Automate.Bluesky](https://www.nuget.org/packages/OC.Automate.Bluesky) · v2.0.2 · ⬇ 1,007
-- [Initials.AutoLink](https://www.nuget.org/packages/Initials.AutoLink) · v1.1.0 · ⬇ 832
-- [OC.HiddenDashboard](https://www.nuget.org/packages/OC.HiddenDashboard) · v1.2.0 · ⬇ 657
-- [ocTweetThis](https://www.nuget.org/packages/ocTweetThis) · v0.0.1 · ⬇ 548
-- [OC.UFMMemberLookup](https://www.nuget.org/packages/OC.UFMMemberLookup) · v17.0.0 · ⬇ 494
+| | Package | Version | Downloads |
+|:-:|---|---|---|
+| 🥇 | **[Umbraco.Community.MediaColourFinder](https://www.nuget.org/packages/Umbraco.Community.MediaColourFinder)** | ![v](https://img.shields.io/nuget/v/Umbraco.Community.MediaColourFinder?style=flat-square&label=&color=7928ca) | ![dl](https://img.shields.io/nuget/dt/Umbraco.Community.MediaColourFinder?style=flat-square&label=&color=00b8b0) |
+| 🥈 | **[OC.MediaColourFinderV2](https://www.nuget.org/packages/OC.MediaColourFinderV2)** | ![v](https://img.shields.io/nuget/v/OC.MediaColourFinderV2?style=flat-square&label=&color=7928ca) | ![dl](https://img.shields.io/nuget/dt/OC.MediaColourFinderV2?style=flat-square&label=&color=00b8b0) |
+| 🥉 | **[oc.MultipleDatePicker](https://www.nuget.org/packages/oc.MultipleDatePicker)** | ![v](https://img.shields.io/nuget/v/oc.MultipleDatePicker?style=flat-square&label=&color=7928ca) | ![dl](https://img.shields.io/nuget/dt/oc.MultipleDatePicker?style=flat-square&label=&color=00b8b0) |
+|  | **[OC.PowerSort](https://www.nuget.org/packages/OC.PowerSort)** | ![v](https://img.shields.io/nuget/v/OC.PowerSort?style=flat-square&label=&color=7928ca) | ![dl](https://img.shields.io/nuget/dt/OC.PowerSort?style=flat-square&label=&color=00b8b0) |
+|  | **[OC.Automate.Mastodon](https://www.nuget.org/packages/OC.Automate.Mastodon)** | ![v](https://img.shields.io/nuget/v/OC.Automate.Mastodon?style=flat-square&label=&color=7928ca) | ![dl](https://img.shields.io/nuget/dt/OC.Automate.Mastodon?style=flat-square&label=&color=00b8b0) |
+|  | **[OC.MultiHotspot](https://www.nuget.org/packages/OC.MultiHotspot)** | ![v](https://img.shields.io/nuget/v/OC.MultiHotspot?style=flat-square&label=&color=7928ca) | ![dl](https://img.shields.io/nuget/dt/OC.MultiHotspot?style=flat-square&label=&color=00b8b0) |
+|  | **[OC.UFMFallbacks](https://www.nuget.org/packages/OC.UFMFallbacks)** | ![v](https://img.shields.io/nuget/v/OC.UFMFallbacks?style=flat-square&label=&color=7928ca) | ![dl](https://img.shields.io/nuget/dt/OC.UFMFallbacks?style=flat-square&label=&color=00b8b0) |
+|  | **[OC.Automate.LinkedIn](https://www.nuget.org/packages/OC.Automate.LinkedIn)** | ![v](https://img.shields.io/nuget/v/OC.Automate.LinkedIn?style=flat-square&label=&color=7928ca) | ![dl](https://img.shields.io/nuget/dt/OC.Automate.LinkedIn?style=flat-square&label=&color=00b8b0) |
+|  | **[OC.Automate.Bluesky](https://www.nuget.org/packages/OC.Automate.Bluesky)** | ![v](https://img.shields.io/nuget/v/OC.Automate.Bluesky?style=flat-square&label=&color=7928ca) | ![dl](https://img.shields.io/nuget/dt/OC.Automate.Bluesky?style=flat-square&label=&color=00b8b0) |
+|  | **[Initials.AutoLink](https://www.nuget.org/packages/Initials.AutoLink)** | ![v](https://img.shields.io/nuget/v/Initials.AutoLink?style=flat-square&label=&color=7928ca) | ![dl](https://img.shields.io/nuget/dt/Initials.AutoLink?style=flat-square&label=&color=00b8b0) |
+|  | **[OC.HiddenDashboard](https://www.nuget.org/packages/OC.HiddenDashboard)** | ![v](https://img.shields.io/nuget/v/OC.HiddenDashboard?style=flat-square&label=&color=7928ca) | ![dl](https://img.shields.io/nuget/dt/OC.HiddenDashboard?style=flat-square&label=&color=00b8b0) |
+|  | **[ocTweetThis](https://www.nuget.org/packages/ocTweetThis)** | ![v](https://img.shields.io/nuget/v/ocTweetThis?style=flat-square&label=&color=7928ca) | ![dl](https://img.shields.io/nuget/dt/ocTweetThis?style=flat-square&label=&color=00b8b0) |
+|  | **[OC.UFMMemberLookup](https://www.nuget.org/packages/OC.UFMMemberLookup)** | ![v](https://img.shields.io/nuget/v/OC.UFMMemberLookup?style=flat-square&label=&color=7928ca) | ![dl](https://img.shields.io/nuget/dt/OC.UFMMemberLookup?style=flat-square&label=&color=00b8b0) |
 <!-- NUGET-LIST:END -->
