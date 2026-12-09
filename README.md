@@ -31,7 +31,12 @@ Senior .NET developer from Scotland, working mostly with **Umbraco**, **.NET** a
 ## ⚡ Recent activity
 
 <!-- ACTIVITY-LIST:START -->
-_Fills in on the first daily run._
+- ⬆️ Pushed to **[spotifyTurntable](https://github.com/OwainWilliams/spotifyTurntable)** · 07 Dec
+- ⬆️ Pushed to **[High5YouRock](https://github.com/H5YR/High5YouRock)** · 08 Dec
+- ⬆️ Pushed to **[virtual-office](https://github.com/OwainWilliams/virtual-office)** · 07 Dec
+- ⬆️ Pushed to **[Winston](https://github.com/OwainWilliams/Winston)** · 07 Dec
+- ⬆️ Pushed to **[UmbracoTeesDay](https://github.com/OwainWilliams/UmbracoTeesDay)** · 06 Dec
+- 🚀 Released [1.2.2](https://github.com/OwainWilliams/Winston/releases/tag/1.2.2) in **[Winston](https://github.com/OwainWilliams/Winston)** · 07 Dec
 <!-- ACTIVITY-LIST:END -->
 
 ## ✍️ Latest posts
